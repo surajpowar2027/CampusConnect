@@ -5,6 +5,8 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+node_modules/
+.vercel/
 .python-version
 
 # Virtual environments
@@ -17,6 +19,7 @@ ENV/
 .env
 .env.*
 !.env.example
+!.env.production.example
 
 # Editor and OS files
 .vscode/
