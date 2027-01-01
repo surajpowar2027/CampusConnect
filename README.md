@@ -55,7 +55,7 @@ The current Supabase `events` table exposes `id`, `organizer_id`, `title`, `capa
 
 ### Vercel frontend
 
-Create a Vercel project from this repository with **Root Directory** set to `Frontend`. `Frontend/vercel.json` sets the Vite build command, `npm ci` install, `dist` output, and SPA fallback. Set the Vercel environment variable `VITE_API_URL` to the Render web service's public **HTTPS origin** (for example, `https://<render-service>.onrender.com`, without `/api` or a trailing slash) for Production, Preview, and Development as needed. The frontend deliberately does not fall back to localhost in production.
+Create a Vercel project from this repository with **Root Directory** set to `Frontend`. `Frontend/vercel.json` sets the Vite build command, `npm ci` install, `dist` output, and SPA fallback. Set the Vercel environment variable `VITE_API_URL` to `https://campusconnect-xjos.onrender.com` for Production and Preview (and Development if desired), without `/api` or a trailing slash. The frontend deliberately does not fall back to localhost in production.
 
 ### One-time capacity setup
 
